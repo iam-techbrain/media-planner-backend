@@ -1,0 +1,13 @@
+# 1. virtual env create
+python -m venv venv 
+
+# 2. activate
+venv\Scripts\activate   # Windows
+source venv/bin/activate  # Linux/Mac
+
+# 3. install packages
+pip install fastapi uvicorn sqlalchemy pymysql passlib[bcrypt] python-jose
+
+#4 pip install -r requirements.txt
+
+#5 Run command - uvicorn app.main:app --reload
