@@ -201,3 +201,8 @@ app.include_router(TaskAssests)
 app.include_router(Comment)
 app.include_router(Dashboardreport)
 app.include_router(developer_router)
+
+
+@app.get("/health", tags=["Health"])
+def health_check():
+    return {"status": "ok"}
