@@ -5,7 +5,7 @@ services:
       dockerfile: Dockerfile
     container_name: mediaplanner-backend
     ports:
-      - "8000:8000"
+      - "8002:8000"
     volumes:
       - ./uploads:/app/uploads
     healthcheck:
